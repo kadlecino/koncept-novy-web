@@ -363,7 +363,7 @@
       call.setAttribute('aria-expanded', panel.hidden ? 'false' : 'true');
     });
     const sc = $('[data-sticky-call]');
-    sc.textContent = 'Nechat číslo';
+    sc.textContent = 'Zavolejte mi';
     sc.setAttribute('href', '#kalkulacka');
     sc.setAttribute('data-open-form', '');
   }
